@@ -4,10 +4,8 @@
   "compatibility_date": "2026-01-20",
   "workers_dev": true,
   "keep_vars": true,
-  "kv_namespaces": [{ "binding": "C" }],
-  "routes": [{ "pattern": "node7k2x9.us.ci", "custom_domain": true }]
+  "kv_namespaces": [{ "binding": "C" }]
 }
-
 
 
 
